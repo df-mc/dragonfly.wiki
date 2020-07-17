@@ -1,7 +1,7 @@
 Welcome to Dragonfly.
 
-This wiki is the main source of information for developers looking to start developing servers and
-libraries using Dragonfly.
+This wiki is the main source of information for developers looking to start developing servers and libraries 
+using Dragonfly.
 
 ## Questions or need help?
 Feel free to join our Discord server to talk.
