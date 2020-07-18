@@ -20,7 +20,7 @@ adding multiple buttons with images of which the player can select one, and the 
 Custom forms may have any amount of buttons which the player can fill out in their respective ways. Available
 buttons are listed below.
 * [Label](https://github.com/df-mc/dragonfly/blob/master/dragonfly/player/form/element.go#L11) (Text element)
-* [Input](https://github.com/df-mc/dragonfly/blob/master/dragonfly/player/form/element.go#L18)
+* [Input](https://github.com/df-mc/dragonfly/blob/master/````dragonfly/player/form/element.go#L18)
 * [Toggle](https://github.com/df-mc/dragonfly/blob/master/dragonfly/player/form/element.go#L38)
 * [Slider](https://github.com/df-mc/dragonfly/blob/master/dragonfly/player/form/element.go#L55)
 * [Dropdown](https://github.com/df-mc/dragonfly/blob/master/dragonfly/player/form/element.go#L77)
@@ -80,27 +80,29 @@ import (
 
 // send sends SomeForm to a *player.Player.
 func send(p *player.Player) {
-	p.SendForm(form.New(SomeForm{
-		Names:  form.Dropdown{
-			Text:         "Dropdown text",
-			Options:      []string{"AAA", "BBB"},
-			DefaultIndex: 0, // This field may be omitted as it has the default value.
+	f := form.New(
+		SomeForm{
+			Names:  form.Dropdown{
+				Text:         "Dropdown text",
+				Options:      []string{"AAA", "BBB"},
+				DefaultIndex: 0, // This field may be omitted as it has the default value.
+			},
+			Input:  form.Input{
+				Text:        "Input text",
+				Default:     "", // This field may be omitted as it has the default value.
+				Placeholder: "Hello, World!",
+			},
+			Amount: form.Slider{
+				Text:     "Slider text",
+				Min:      0, // This field may be omitted as it has the default value.
+				Max:      10,
+				StepSize: 1,
+				Default:  5,
+			},
 		},
-		Input:  form.Input{
-			Text:        "Input text",
-			Default:     "", // This field may be omitted as it has the default value.
-			Placeholder: "Hello, World!",
-		},
-		Amount: form.Slider{
-			Text:     "Slider text",
-			Min:      0, // This field may be omitted as it has the default value.
-			Max:      10,
-			StepSize: 1,
-			Default:  5,
-		},
-	},
 		"SomeForm's title",
-	))
+	)
+	p.SendForm(f)
 }
 ```
 
