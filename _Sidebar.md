@@ -1,4 +1,5 @@
 * [Home](https://github.com/df-mc/dragonfly/wiki)
 * [Installation](https://github.com/df-mc/dragonfly/wiki/Installation)
+* [FAQ](https://github.com/df-mc/dragonfly/wiki/Frequently-Asked-Questions-(FAQ))
 * Developer Resources
     - [Forms](https://github.com/df-mc/dragonfly/wiki/Forms)
