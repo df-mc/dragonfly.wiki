@@ -12,7 +12,7 @@ If you still can't join your server, make sure that the Minecraft version you're
 
 ![The latest Dragonfly commit with a message indicating the server version.](https://i.imgur.com/z3ZzKWm.png)
 
-If your server does not display a server version and you instantly disconnect when connecting to it, this may be because your Dragonfly server is outdated in comparison to your client version. In Minecraft version 1.16.210, the RakNet pong format (the data that is sent from a server to show the client MOTDs, player count, and more) was changed which resulted in newer versions instantly rejecting servers that have older pong responses. 
+If your server does not display a server version and you instantly disconnect when connecting to it, this may be because your server is running a version prior to 1.16.210. In .210, the RakNet pong format (the data that is sent from a server to show the client the MOTD, player count, and more) was changed which resulted in newer versions instantly rejecting servers that have older pong responses. 
 
 ## How do I update my Dragonfly server?
 
