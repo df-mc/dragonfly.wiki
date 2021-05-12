@@ -4,7 +4,7 @@ This wiki is the main source of information for developers looking to start deve
 using Dragonfly.
 
 ## What is Dragonfly?
-Dragonfly is a server software for the Minecraft: Bedrock Edition (Android, iOS, Windows 10 and more). Written in Go, it allows simplistic code, super-fast startup, and great performance.
+Dragonfly is a server software for Minecraft: Bedrock Edition (Android, iOS, Windows 10 and more). Written in Go, it allows simplistic code, super-fast startup, and great performance.
 
 Dragonfly is currently not stable for production use and is in feature freeze [until the issues in the Dragonfly cleanup project are addressed.](https://github.com/df-mc/dragonfly/projects/1)
 
