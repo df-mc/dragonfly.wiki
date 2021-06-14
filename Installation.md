@@ -17,3 +17,9 @@ cd dragonfly
 
 go run main.go
 ```
+
+###### Install dragonfly with your go modules project:
+
+```
+go get -u https://github.com/df-mc/dragonfly
+```
