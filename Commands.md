@@ -5,6 +5,7 @@
 * [Creating a command](#creating-a-command)
 * [Sub commands](#sub-commands)
 * [Registering commands](#registering-commands)
+* [Other resources](#other-resources)
 
 ## Overview
 
@@ -17,6 +18,8 @@ Creating a command requires you to create a structure that implements the [cmd.R
 Example `cmd.Runnable` implementation:
 
 ```go
+package commands
+
 import "github.com/df-mc/dragonfly/server/cmd"
 
 // ExampleCommand contains our command parameters.
@@ -38,3 +41,18 @@ func (c ExampleCommand) Run(source cmd.Source, output *cmd.Output) {
 ## Sub commands
 
 ## Registering commands
+
+Registering commands can be done via `cmd.Register`.
+An example implementation of `cmd.Register` for simple commands:
+```go
+package main
+
+import "github.com/df-mc/dragonfly/server/cmd"
+
+func registerCommands () {
+    cmd.Register(cmd.New("example", "An example of using commands", []string{"eg"}, commands.ExampleCommand{}))
+}
+```
+
+## Other resources
+* [df-mc/plots](https://github.com/df-mc/plots/tree/master/plot/command)
