@@ -1,4 +1,3 @@
-# What is Dragonfly
 Dragonfly is a server software for Minecraft that's powered by [Go](https://golang.org/).
 
 ## Intended audiences
