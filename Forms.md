@@ -37,8 +37,8 @@ package main
 
 import (
 	"fmt"
-	"github.com/df-mc/dragonfly/dragonfly/player"
-	"github.com/df-mc/dragonfly/dragonfly/player/form"
+	"github.com/df-mc/dragonfly/server/player"
+	"github.com/df-mc/dragonfly/server/player/form"
 )
 
 // SomeForm holds the structure of our form. The order in which elements appear is defined by the order of
@@ -72,8 +72,8 @@ the form is finally initialised and sent to the player.
 package main
 
 import (
-	"github.com/df-mc/dragonfly/dragonfly/player"
-	"github.com/df-mc/dragonfly/dragonfly/player/form"
+	"github.com/df-mc/dragonfly/server/player"
+	"github.com/df-mc/dragonfly/server/player/form"
 )
 
 // ...
