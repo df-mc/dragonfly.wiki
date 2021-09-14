@@ -20,4 +20,4 @@ Dragonfly believes in abstraction of the packet layer, thus it does not provide 
 Dragonfly does not have a traditional event handling system, instead a per-player handler can be registered to handle all actions originated from said player.
 
 ## Community
-If you have any other questions, you ask us in the [Bedrock Gophers](https://discord.gg/U4kFWHhTNR) discord server
+If you have any other questions, come join us in the [Bedrock Gophers](https://discord.gg/U4kFWHhTNR) Discord server!
