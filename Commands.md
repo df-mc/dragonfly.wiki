@@ -26,6 +26,7 @@ import "github.com/df-mc/dragonfly/server/cmd"
 type ExampleCommand struct {
     // Each parameters requires the field to be exported in order for the command to work properly.
     // By default, dragonfly requires the field to not be nil or it will not run the command.
+    // Supported type: int*, uint*, float*, string, bool, mgl64.Vec3 []cmd.Target, cmd.Enum ...
     Number int
     // This would not require the user to specify this field
     OptionalMessage string `optional:""`
