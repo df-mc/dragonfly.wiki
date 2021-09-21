@@ -6,3 +6,4 @@
 * Developer Resources
     - [Commands](https://github.com/df-mc/dragonfly/wiki/Commands)
     - [Forms](https://github.com/df-mc/dragonfly/wiki/Forms)
+    - [Scoreboards](https://github.com/df-mc/dragonfly/wiki/Scoreboards)
