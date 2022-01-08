@@ -23,3 +23,7 @@ go run main.go
 ```
 go get -u github.com/df-mc/dragonfly
 ```
+
+## Video
+[![Dragonfly Tutorial #1 - Starting a serverl](http://img.youtube.com/vi/21W0jueJ7oU/0.jpg)](http://www.youtube.com/watch?v=21W0jueJ7oU "Dragonfly Tutorial #1 - Starting a server")
+
