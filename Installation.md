@@ -1,4 +1,4 @@
-Since Dragonfly is still in it's early stages, there aren't any prebuilt executables. These may be provided when Dragonfly becomes more stable.
+Since Dragonfly is still in it's early stages, there aren't any prebuilt executables. These may be provided when Dragonfly becomes more stable. Instructions and a tutorial video can be found below.
 
 ## Development Install
 
