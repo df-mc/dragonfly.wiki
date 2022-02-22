@@ -16,10 +16,10 @@ If you still can't join your server, make sure that the Minecraft version you're
 
 If you're using Dragonfly as a library, you can simply do:
 ```
-go get -u github.com/df-mc/dragonfly
+go get -u github.com/df-mc/dragonfly@master
 ```
 
-This will download the latest Dragonfly tag. If you're targeting a specific tag, try:
+This will download the latest stable Dragonfly tag. If you're targeting a specific tag, try:
 ```
 go get -u github.com/df-mc/dragonfly@tag
 ```
