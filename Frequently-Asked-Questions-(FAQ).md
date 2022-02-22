@@ -4,15 +4,13 @@ Dragonfly works a bit differently in comparison to other server software. Dragon
 If you're interested in using Dragonfly as a library, check out the development resources.
 
 ## I can't join my Dragonfly server?
-If you're running your server locally, loopback restrictions may be behind the issue. To remove this limitation, run the following command in Windows PowerShell as an administrator:
+If you're running your server locally and you're on Windows, loopback restrictions may be behind the issue. To remove this limitation, run the following command in Windows PowerShell as an administrator:
 ```
 CheckNetIsolation LoopbackExempt -a -n="Microsoft.MinecraftUWP_8wekyb3d8bbwe"
 ```
 If you still can't join your server, make sure that the Minecraft version you're running matches the version your Dragonfly server is using. The latest versions of Dragonfly should display the version it was designed for, however older versions do not.
 
 ![The latest Dragonfly commit with a message indicating the server version.](https://i.imgur.com/z3ZzKWm.png)
-
-If your server does not display a server version and you instantly disconnect when connecting to it, this may be because your server is running a version prior to 1.16.210. In .210, the RakNet pong format (the data that is sent from a server to show the client the MOTD, player count, and more) was changed which resulted in newer versions instantly rejecting servers that have older pong responses. 
 
 ## How do I update my Dragonfly server?
 
