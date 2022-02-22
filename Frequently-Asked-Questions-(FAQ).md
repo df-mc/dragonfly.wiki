@@ -19,9 +19,9 @@ If you're using Dragonfly as a library, you can simply do:
 go get -u github.com/df-mc/dragonfly
 ```
 
-This will download the latest Dragonfly tag. If you're targeting a specific commit, try:
+This will download the latest Dragonfly tag. If you're targeting a specific tag, try:
 ```
-go get -u github.com/df-mc/dragonfly@commit-hash
+go get -u github.com/df-mc/dragonfly@tag
 ```
 
-You can also target a specific tag by using the same command, however replacing the commit-hash with the tag name.
+You can also target a specific commit by using the same command by replacing the tag placeholder with the commit hash.
