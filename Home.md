@@ -6,7 +6,7 @@ using Dragonfly.
 ## What is Dragonfly?
 Dragonfly is a server software for Minecraft: Bedrock Edition (Android, iOS, Windows 10 and more). Written in Go, it allows simplistic code, super-fast startup and great performance and scaling.
 
-Dragonfly is currently possibly not stable for production.
+Dragonfly can and is being used on production, but it is certainly not the most battle tested. Please feel free to open issues for any bugs or features that you'd like to see addressed.
 
 ## Questions or need help?
 Feel free to join our Discord server to talk.
