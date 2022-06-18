@@ -2,6 +2,7 @@
 
 ## Index
 * [Overview](#overview)
+* [Examples](#examples)
 
 ## Overview
 To create a new scoreboard, you can use the `scoreboard.New()` method, with the argument(s) passed used as the
@@ -14,3 +15,21 @@ method.
 
 Scoreboards in Dragonfly may be sent using the `(*Player).SendScoreboard()` method, which will send a scoreboard
 to a player. These scoreboards can be removed similarly using the `(*Player).RemoveScoreboard()` method.
+
+## Examples
+
+```go
+package main
+
+import (
+	"github.com/df-mc/dragonfly/server/player/scoreboard"
+	"github.com/df-mc/dragonfly/server/player"
+)
+
+func sendScoreboard(p *player.Player) {
+	s := scoreboard.New("Title")
+	s.Set(0, "Hello,")
+	s.Set(1, "World!")
+	p.SendScoreboard(s)
+}
+```
