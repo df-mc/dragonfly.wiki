@@ -25,11 +25,11 @@ import "github.com/df-mc/dragonfly/server/cmd"
 // ExampleCommand contains our command parameters.
 type ExampleCommand struct {
     // Each parameters requires the field to be exported in order for the command to work properly.
-    // By default, dragonfly requires the field to not be nil or it will not run the command.
-    // Supported type: int*, uint*, float*, string, bool, mgl64.Vec3 []cmd.Target, cmd.Enum ...
-    Number int
+    // The `cmd:""` struct tag may be specified to change the name of the parameter and its suffix.
+    // Supported type: int*, uint*, float*, string, bool, mgl64.Vec3, []cmd.Target, cmd.Enum ...
+    Number int `cmd:"number"`
     // This would not require the user to specify this field
-    OptionalMessage string `optional:""`
+    OptionalMessage cmd.Optional[string]
 }
 
 // Run will be called when the player runs the command. In this case, we will print the number back to the player
@@ -50,7 +50,7 @@ package main
 
 import "github.com/df-mc/dragonfly/server/cmd"
 
-func registerCommands () {
+func registerCommands() {
     cmd.Register(cmd.New("example", "An example of using commands", []string{"eg"}, commands.ExampleCommand{}))
 }
 ```
