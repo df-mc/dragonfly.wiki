@@ -1,16 +1,8 @@
-## How do you install plugins?
-Dragonfly works a bit differently in comparison to other server software. Dragonfly is designed to be used as a library, and there is no plugin API of any sort to load plugins on the go. 
+## Is Dragonfly ready for use?
+Dragonfly is currently in it's early developmental phases. While you certainly can use it, there will be things that are lacking or unimplemented. If you encounter any bugs or would like to see a feature implemented, feel free to open an issue.
 
-If you're interested in using Dragonfly as a library, check out the development resources.
-
-## I can't join my Dragonfly server?
-If you're running your server locally and you're on Windows, loopback restrictions may be behind the issue. To remove this limitation, run the following command in Windows PowerShell as an administrator:
-```
-CheckNetIsolation LoopbackExempt -a -n="Microsoft.MinecraftUWP_8wekyb3d8bbwe"
-```
-If you still can't join your server, make sure that the Minecraft version you're running matches the version your Dragonfly server is using. The latest versions of Dragonfly should display the version it was designed for, however older versions do not.
-
-![The latest Dragonfly commit with a message indicating the server version.](https://i.imgur.com/z3ZzKWm.png)
+## How do I add plugins?
+Due to the way Dragonfly functions, it doesn't support plugins. Dragonfly is a library that has to be included by another program, where the actual logic would be controlled, altered and extended by the main program.
 
 ## How do I update my Dragonfly server?
 
