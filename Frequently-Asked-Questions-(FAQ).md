@@ -1,5 +1,5 @@
 ## How do you install plugins?
-Dragonfly works a bit differently in comparison to other server software. Dragonfly was designed to be used as a library, and there is no plugin API of any sort to load plugins on the go. 
+Dragonfly works a bit differently in comparison to other server software. Dragonfly is designed to be used as a library, and there is no plugin API of any sort to load plugins on the go. 
 
 If you're interested in using Dragonfly as a library, check out the development resources.
 
