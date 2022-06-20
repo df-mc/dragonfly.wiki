@@ -56,21 +56,8 @@ func registerCommands() {
 ## Sub commands
 As explained in [Registering commands](#registering-commands), `cmd.New` accepts multiple `cmd.Runnable` implementations.
 This functionality may be used to create sub commands within your commands. Let's say we want to have a `/pet` command with
-a `/pet create` and a `/pet delete` subcommand. We will start off by creating a `cmd.SubCommand` for both of these sub
+a `/pet create` and a `/pet delete` subcommand. We will start off by creating a `cmd.Runnable` for both of these sub
 commands:
-
-```go
-package pet
-
-type createSub string
-func (createSub) SubName() string { return "create" }
-
-type deleteSub string
-func (deleteSub) SubName() string { return "delete" }
-```
-
-Now that we have both of these `cmd.SubCommand` implementations, we will create two separate `cmd.Runnable` implementations,
-one for both of the sub commands. We will use these `cmd.SubCommand`s as command parameters here.
 
 ```go
 package pet
@@ -78,22 +65,42 @@ package pet
 import "github.com/df-mc/dragonfly/server/cmd"
 
 type CreateCommand struct {
-	// Our first parameter is the `cmd.SubCommand` implementation. Note that the name of this
-	// field does not matter.
-	Sub createSub
+	Name cmd.Varargs `cmd:"name"`
+}
+
+func (CreateCommand) Run(source cmd.Source, output *cmd.Output) {}
+
+type DeleteCommand struct {}
+
+func (DeleteCommand) Run(source cmd.Source, output *cmd.Output) {}
+```
+
+Now that we have both of these `cmd.Runnable` implementations, we will add a field at the start of these
+structs to turn these into sub commands. By default, this will use the field name. A `cmd:"name"` struct tag can be
+added here to make the parser use a different sub command name.
+
+```go
+package pet
+
+import "github.com/df-mc/dragonfly/server/cmd"
+
+type CreateCommand struct {
+	// This sub command will be accessible as /pet create <name>.
+	Create cmd.SubCommand `cmd:"create"`
 	Name cmd.Varargs `cmd:"name"`
 }
 
 func (CreateCommand) Run(source cmd.Source, output *cmd.Output) {}
 
 type DeleteCommand struct {
-	Sub deleteSub
+	// This subcommand will be accessible as /pet Delete.
+	Delete cmd.SubCommand
 }
 
 func (DeleteCommand) Run(source cmd.Source, output *cmd.Output) {}
 ```
 
-Having created `cmd.Runnable` implementations for both of our subcommands, we can now run `cmd.New` and register the command:
+Having created complete `cmd.Runnable` implementations for both of our subcommands, we can now run `cmd.New` and register the command:
 
 ```go
 package pet
