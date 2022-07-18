@@ -2,8 +2,8 @@ Since Dragonfly is still in its early stages, there aren't any prebuilt executab
 
 #### Installation as library
 The following commands assume you have created a new directory for your Go project, and you are trying to import dragonfly.
-```
-go mod init github.com/<user>/<module name>
+```shell
+go mod init github.com/user/module # Insert your own username and project name here.
 go get github.com/df-mc/dragonfly
 ```
 
@@ -11,7 +11,7 @@ go get github.com/df-mc/dragonfly
 
 #### Installation of the latest commit
 The following commands download the latest dragonfly commit and run it.
-```
+```shell
 git clone https://github.com/df-mc/dragonfly
 cd dragonfly
 go run main.go
