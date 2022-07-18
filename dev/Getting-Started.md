@@ -21,7 +21,17 @@ go run main.go
 ```
 
 Dragonfly should now start and display log messages that look like this:
-![img.png](startup.png)
+```
+INFO[0000] Loading server...                            
+DEBU[0000] Loading world...                              dimension=overworld
+INFO[0000] Loaded world "World".                         dimension=overworld
+DEBU[0000] Loading world...                              dimension=nether
+INFO[0000] Loaded world "World".                         dimension=nether
+DEBU[0000] Loading world...                              dimension=end
+INFO[0000] Loaded world "World".                         dimension=end
+INFO[0000] Starting Dragonfly for Minecraft v1.19.10... 
+INFO[0000] Server running on [::]:19132.
+```
 
 Your server is now running. By default, Dragonfly will run on port 19132.
 This setting and others may be edited in the config.toml file.
