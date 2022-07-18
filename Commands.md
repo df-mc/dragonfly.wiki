@@ -28,7 +28,7 @@ type ExampleCommand struct {
     // Supported type: int*, uint*, float*, string, bool, mgl64.Vec3, []cmd.Target, cmd.Enum ...
     Number int `cmd:"number"`
     // Wrapping the parameter type in `cmd.Optional` makes the parameter optional, meaning a cmd.Source
-	// does not need to supply it.
+    // does not need to supply it.
     OptionalMessage cmd.Optional[string]
 }
 
@@ -108,7 +108,7 @@ package pet
 import "github.com/df-mc/dragonfly/server/cmd"
 
 func registerCommands() {
-	// We pass both cmd.Runnable implementations here. Passing nil for the aliases is valid.
+    // We pass both cmd.Runnable implementations here. Passing nil for the aliases is valid.
     cmd.Register(cmd.New("pet", "Pet management", nil, CreateCommand{}, DeleteCommand{}))
 }
 ```
