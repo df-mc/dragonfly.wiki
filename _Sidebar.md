@@ -4,6 +4,7 @@
 * [FAQ](https://github.com/df-mc/dragonfly/wiki/Frequently-Asked-Questions-(FAQ))
 * [Releases](https://github.com/df-mc/dragonfly/wiki/Releases)
 * Developer Resources
+    - [Getting Started](https://github.com/df-mc/dragonfly/wiki/Getting-Started)
     - [Forms](https://github.com/df-mc/dragonfly/wiki/Forms)
     - [Commands](https://github.com/df-mc/dragonfly/wiki/Commands)
     - [Scoreboards](https://github.com/df-mc/dragonfly/wiki/Scoreboards)
