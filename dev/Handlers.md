@@ -4,6 +4,7 @@
 * [Overview](#overview)
 * [Using player handlers](#using-player-handlers)
 * [Switching player handlers](#switching-player-handlers)
+* [Using handlers to store session data](#using-handlers-to-store-session-data)
 * [Other handlers](#other-handlers)
 
 ## Overview
@@ -121,6 +122,32 @@ p.Handle(NewOtherHandler())
 ```
 `p.Handle(...)` can be called at any point in time to change a player's
 handler, such as when the player enters a minigame or returns to the hub.
+
+## Using handlers to store session data
+Servers often need to store data for the duration of a player's session. 
+Handlers can be seen as a built-in system for this: Simply by adding fields
+to the handler, like so:
+```go
+type MyHandler struct {
+	player.NopHandler
+	p *player.Player
+	
+	deaths int
+	kills int
+}
+```
+By implementing the `HandleDeath(damage.Source)` method, you can detect
+when the player quits and, for example, store the data to disk. The
+handler of a player can be retrieved by calling `p.Handler()`, and asserting
+it to the correct type like this:
+```go
+handler, ok := p.Handler().(*MyHandler)
+if !ok {
+	// The player's handler is not *MyHandler
+	return
+}
+fmt.Println(handler.deaths)
+```
 
 ## Other handlers
 While player handlers are the most commonly used, this system of attaching
