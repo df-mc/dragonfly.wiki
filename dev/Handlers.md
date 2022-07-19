@@ -28,7 +28,7 @@ type MyHandler struct {
 `MyHandler` has a `p` field. This will later hold the player that this
 handler will listen to. You can also add other fields that you want to
 use for the duration of a player's session. It is generally recommended 
-to have a `New...` function for your handler to create it, so we will 
+to have a `New...` function for your handler to initialise it, so we will 
 create that:
 ```go
 func NewMyHandler(p *player.Player) *MyHandler {
@@ -50,7 +50,7 @@ type MyHandler struct {
 `player.NopHandler` is the default `player.Handler` assigned to a player.
 This handler has no behaviour, but it does implement `player.Handler`.
 Embedding it means we do not have to implement all of `player.Handler`'s
-methods if we do not want to. We can now look at `player.Handler`'s methods
+methods if we do not want to. We can now look at [`player.Handler`'s methods]((https://pkg.go.dev/github.com/df-mc/dragonfly/server/player#Handler))
 and see which event we want to handle in `MyHandler`. For this example, we
 will cancel a player sending a chat message and print it to the terminal:
 ```go
