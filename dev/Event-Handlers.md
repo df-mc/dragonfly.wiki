@@ -6,6 +6,7 @@
 * [Switching player handlers](#switching-player-handlers)
 * [Using handlers to store session data](#using-handlers-to-store-session-data)
 * [Other handlers](#other-handlers)
+* [Multiple simultaneous handlers](#multiple-simultaneous-handlers)
 
 ## Overview
 Dragonfly takes a different approach with event handling than most existing
@@ -123,11 +124,6 @@ p.Handle(NewOtherHandler())
 `p.Handle(...)` can be called at any point in time to change a player's
 handler, such as when the player enters a minigame or returns to the hub.
 
-Note that this system does not allow adding multiple handlers simultaneously
-out of the box. There are libraries that implement solutions to this, such
-as [Peex](https://github.com/AndreasHGK/Peex). Whether you want to use these
-or not depends on your preference and requirements for your server.
-
 ## Using handlers to store session data
 Servers often need to store data for the duration of a player's session. 
 Handlers can be seen as a built-in system for this: Simply by adding fields
@@ -160,3 +156,10 @@ handlers is also used in other places throughout Dragonfly, such as [worlds](htt
 and [inventories](https://pkg.go.dev/github.com/df-mc/dragonfly/server/item/inventory#Handler).
 These systems all function the same way, with a `NopHandler` to embed and
 a `Handle()` method to attach and/or switch the handler.
+
+## Multiple simultaneous handlers
+Dragonfly's system does not support adding multiple handlers simultaneously
+out of the box, where other Bedrock Edition server software might. There 
+are libraries that implement solutions to this however, such as [Peex](https://github.com/AndreasHGK/Peex). 
+Whether you want to use these or not depends on your preference and 
+requirements for your server.
