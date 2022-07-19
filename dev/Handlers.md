@@ -76,7 +76,7 @@ func NewMyHandler(p *player.Player) *MyHandler {
 
 func (m *MyHandler) HandleChat(ctx *event.Context, message *string) {
     ctx.Cancel()
-    fmt.Println(*message)
+	fmt.Println("Player", m.p.Name(), "tried to send:", *message)
 }
 ```
 
