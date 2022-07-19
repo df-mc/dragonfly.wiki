@@ -51,11 +51,11 @@ This handler has no behaviour, but it does implement `player.Handler`.
 Embedding it means we do not have to implement all of `player.Handler`'s
 methods if we do not want to. We can now look at `player.Handler`'s methods
 and see which event we want to handle in `MyHandler`. For this example, we
-will handle a player sending a chat message:
+will cancel a player sending a chat message and print it to the terminal:
 ```go
 func (m *MyHandler) HandleChat(ctx *event.Context, message *string) {
 	ctx.Cancel()
-	fmt.Println(*message)
+	fmt.Println("Player", m.p.Name(), "tried to send:", *message)
 }
 ```
 The `*event.Context` may be cancelled using `ctx.Cancel()`. This will stop
