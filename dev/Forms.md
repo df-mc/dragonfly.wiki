@@ -19,12 +19,12 @@ adding multiple buttons with images of which the player can select one, and the 
 ## Custom forms
 Custom forms may have any amount of buttons which the player can fill out in their respective ways. Available
 buttons are listed below.
-* [Label](https://github.com/df-mc/dragonfly/blob/master/dragonfly/player/form/element.go#L11) (Text element)
-* [Input](https://github.com/df-mc/dragonfly/blob/master/````dragonfly/player/form/element.go#L18)
-* [Toggle](https://github.com/df-mc/dragonfly/blob/master/dragonfly/player/form/element.go#L38)
-* [Slider](https://github.com/df-mc/dragonfly/blob/master/dragonfly/player/form/element.go#L55)
-* [Dropdown](https://github.com/df-mc/dragonfly/blob/master/dragonfly/player/form/element.go#L77)
-* [Step slider](https://github.com/df-mc/dragonfly/blob/master/dragonfly/player/form/element.go#L98)
+* [Label](https://github.com/df-mc/dragonfly/blob/master/server/player/form/element.go#L11) (Text element)
+* [Input](https://github.com/df-mc/dragonfly/blob/master/server/player/form/element.go#L18)
+* [Toggle](https://github.com/df-mc/dragonfly/blob/master/server/player/form/element.go#L38)
+* [Slider](https://github.com/df-mc/dragonfly/blob/master/server/player/form/element.go#L55)
+* [Dropdown](https://github.com/df-mc/dragonfly/blob/master/server/player/form/element.go#L77)
+* [Step slider](https://github.com/df-mc/dragonfly/blob/master/server/player/form/element.go#L98)
 
 Custom forms may be created by building a structure composed of fields that have the types above. 
 Additionally, custom form structures must implement the 
